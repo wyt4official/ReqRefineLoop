@@ -1,7 +1,4 @@
-MIT License
-
-This license applies to the original code, configuration files, prompts and
-documentation. It excludes data/instances.json and third-party materials.
+MIT License for original code, configuration, prompts and documentation (excluding data/instances.json and third-party materials)
 
 Copyright (c) 2026 ReqRefineLoop contributors
 
