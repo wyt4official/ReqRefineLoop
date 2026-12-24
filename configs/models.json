@@ -1,0 +1,76 @@
+{
+  "gemma": {
+    "repo": "google/gemma-4-31B-it",
+    "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+    "dtype": "bfloat16",
+    "max_model_len": 32768,
+    "max_num_seqs": 4,
+    "tp": 2,
+    "generation_config": "vllm",
+    "reasoning_parser": "gemma4",
+    "language_model_only": true,
+    "request_namespace": "44e2b5ca57fc484c295e6e5dc3f923df867c7076019d4c4fb1ed81551cc4cc1a",
+    "sha256": {
+      "config.json": "e967dd38bc5cfd38bd09a995a7bf4a754075df2b46aba68f7fbb5a791e6d8dd1",
+      "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4",
+      "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f"
+    }
+  },
+  "mc": {
+    "repo": "lytang/MiniCheck-Flan-T5-Large",
+    "revision": "96eafd01cee2d16cf81aaa2fb226b14f422a37b3",
+    "dtype": "float32",
+    "request_namespace": "c1c1e0d74d23a27047c536f50158d8173a8d55db3b3579970adfe43f0691a520",
+    "sha256": {
+      "config.json": "d8e91aa8739d845d2572fa8db9cb6523d06208c14fedb8f7623f49283a305653"
+    }
+  },
+  "nli": {
+    "repo": "MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli",
+    "revision": "b3546ea6b0346eb6f8d5d68b13c7dc6d0376b3d7",
+    "dtype": "float16",
+    "request_namespace": "671fa8a6aa66189d9d20144c4ae70489abef308ae13916481d70bdf964be9132",
+    "sha256": {
+      "config.json": "7f9d420b616691c5b575bab8839719aefbddc656d8e1316519414b097ce43e3d"
+    }
+  },
+  "qwen": {
+    "repo": "Qwen/Qwen3.8-27B",
+    "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+    "dtype": "bfloat16",
+    "max_model_len": 8192,
+    "max_num_seqs": 16,
+    "tp": 2,
+    "request_namespace": "12e3fde069743108d43208f8ceb69665989f7d523d4045c8563afe99b0103999",
+    "sha256": {
+      "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+      "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+      "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3"
+    }
+  },
+  "glm": {
+    "repo": "zai-org/GLM-4.7-Flash",
+    "revision": "7dd20894a642a0aa287e9827cb1a1f7f91386b67",
+    "dtype": "bfloat16",
+    "max_model_len": 32768,
+    "max_num_seqs": 4,
+    "tp": 2,
+    "generation_config": "vllm",
+    "reasoning_parser": "glm45",
+    "language_model_only": false,
+    "eos_token_id": [
+      154820,
+      154827,
+      154829
+    ],
+    "request_namespace": "9867f005e80205999862be8d605310ea3ed44e0e1b2ce08d8cfa2aa0274f8d4a",
+    "sha256": {
+      "chat_template.jinja": "d63ad536c3c81880043e22ec7fd08db42b4d8fb7c89c7138bc562bfa25281375",
+      "config.json": "dc9b97c7c9bed726a2e6939da4234d5c43abb3edec8812068c9a1af1dbc13acb",
+      "generation_config.json": "e19f4eb8be12cdb62a3737b52a332c7c142cbf5ee24a5de7d806f6132b782425",
+      "model.safetensors.index.json": "91e6e95ca21700f50904a680c8c4212f5aa16dc7c10a013f01c906957c889791",
+      "tokenizer.json": "19e773648cb4e65de8660ea6365e10acca112d42a854923df93db4a6f333a82d",
+      "tokenizer_config.json": "31a173e2797ddc8b72ac996803513e627fc28d7aad02cfcce321a431d865c86d"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "families": {
+    "achievement_modal": [
+      "ensure",
+      "guarantee",
+      "achieve",
+      "prevent",
+      "eliminate",
+      "avoid",
+      "maintain",
+      "keep",
+      "make",
+      "sure"
+    ],
+    "occurrence": [
+      "occur",
+      "happen",
+      "arise",
+      "remain"
+    ],
+    "scale_direction": [
+      "reduce",
+      "increase",
+      "decrease",
+      "improve",
+      "enhance",
+      "optimize",
+      "minimize"
+    ],
+    "degree_negation_universal": [
+      "all",
+      "never",
+      "no",
+      "none",
+      "zero",
+      "completely",
+      "not",
+      "do"
+    ],
+    "generic_goal_nouns": [
+      "goal",
+      "objective",
+      "target",
+      "instance",
+      "case",
+      "occurrence",
+      "frequency",
+      "rate"
+    ]
+  }
+}
