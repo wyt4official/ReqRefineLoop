@@ -1,0 +1,65 @@
+Propose ONE strategy goal for achieving the goal below (proposal {{ index }} of {{ total }}).
+
+PARENT GOAL: "{{ parent_label }}"
+{% if ancestors %}CONTEXT (ancestor goals, root first): {{ ancestors | join(" > ") }}{% endif %}
+{% if domain_desc %}
+DOMAIN DESCRIPTION (background about this application domain):
+{{ domain_desc }}
+
+Interpret this description for the current parent goal: distinguish background facts
+from software behavior obligations, including triggering conditions and exceptions.
+Preserve obligations relevant to this parent in the generated goals; do not move them into assumptions.
+This strategy alone must cover all these obligations and their stated conditions;
+do not distribute different conditions across the other OR strategies.
+Do not add unrelated domain duties to a narrower parent goal or assume away a stated condition.
+{% endif %}
+
+Use these goal-elicitation questions to guide your thinking:
+{% for q in questions %}- {{ q }}
+{% endfor %}
+{% if proposed %}
+
+STRATEGY GOALS ALREADY PROPOSED for this same parent:
+{% for p in proposed %}{{ loop.index }}. {{ p }}
+{% endfor %}
+Your proposal must be a STRATEGICALLY DIFFERENT way of achieving the parent goal. It is
+NOT acceptable to reword, generalize, narrow, or recombine any strategy listed above.
+Relative to EVERY strategy above, shift at least one of these axes:
+- WHO is responsible for achieving it: the software system itself / a human operator /
+  an external party such as a supplier, customer or third-party service;
+- WHICH mechanism it relies on: e.g. automation, buffering, prediction, contracting,
+  redundancy, prioritisation, prevention-at-source;
+- WHICH resource it spends: time, money, stock, information, personnel, capacity.
+{% endif %}
+
+Produce JSON with this exact shape:
+{
+  "strategy": "<one prescriptive goal statement>",
+  "assumptions": ["<explicit domain assumption>", ...]  // may be empty
+}
+
+Rules:
+- The strategy goal must ON ITS OWN be sufficient to achieve the parent goal: assume none
+  of the other strategies is pursued.
+- It must be a goal (a state of affairs to be achieved), not an action or a task list, and
+  must stay coarse enough to be decomposed into sub-goals of its own afterwards.
+- It must NOT be a rewording of the parent goal. It must be MORE SPECIFIC than the parent:
+  achieving this goal must achieve the parent, while the parent could still be achieved
+  without it -- that is what makes it one option among several rather than the parent said
+  again. Be more specific about HOW the outcome is achieved, not about WHEN the
+  obligation applies. For a conditional parent "when P, achieve Q", every strategy must
+  still deliver Q whenever P holds. Replacing that trigger by "P and X" weakens the
+  obligation: if P holds but X does not, the strategy can hold while the parent fails.
+  Do not invent such an extra eligibility condition, exception, or narrower set of cases.
+  A new mechanism may instead introduce enabling work that the strategy guarantees;
+  it must not assume that work is already completed or restrict the parent's trigger.
+  Before returning JSON, consider a case where the parent's trigger holds but any newly
+  added condition is false. If the parent could then fail, revise this strategy within
+  this response. Preserve explicit exceptions in the original parent and factual domain
+  constraints; do not copy a required behavior from the domain into an assumption.
+- Each assumption must be an INDICATIVE statement of fact about the domain as it already
+  is (e.g. "Supplier lead times vary seasonally.") -- NOT a claim that the strategy or
+  subgoals will achieve the parent. NEVER write an assumption of the form "X will lead to
+  / ensures / reduces / achieves <the parent goal>": that smuggles the conclusion onto the
+  premise side and is rejected. Do not repeat the parent goal's outcome words in an
+  assumption. If you have no genuine domain fact to state, leave "assumptions" empty.

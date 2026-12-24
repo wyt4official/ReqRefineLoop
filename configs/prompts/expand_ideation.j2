@@ -1,0 +1,35 @@
+Refine the following goal by ONE AND-decomposition step.
+
+PARENT GOAL: "{{ parent_label }}"
+{% if ancestors %}CONTEXT (ancestor goals, root first): {{ ancestors | join(" > ") }}{% endif %}
+{% if domain_desc %}
+DOMAIN DESCRIPTION (background about this application domain):
+{{ domain_desc }}
+
+Interpret this description for the current parent goal: distinguish background facts
+from software behavior obligations, including triggering conditions and exceptions.
+Preserve obligations relevant to this parent in the generated goals; do not move them into assumptions.
+The AND subgoals must jointly cover these obligations and their stated conditions.
+Do not add unrelated domain duties to a narrower parent goal or assume away a stated condition.
+{% endif %}
+
+Use these goal-elicitation questions to guide your thinking:
+{% for q in questions %}- {{ q }}
+{% endfor %}
+
+{{ output_header }}
+{
+  "refinement_type": "AND",
+  "subgoals": ["<subgoal 1>", "<subgoal 2>", ...],   // >= 2, each a prescriptive goal statement
+  "assumptions": ["<explicit domain assumption>", ...]  // may be empty for purely logical splits
+}
+
+Rules:
+- ALL subgoals must be JOINTLY required to achieve the parent: this is an AND-decomposition.
+  Do NOT list interchangeable options here.
+- Subgoals must be genuine refinements (not a restatement of the parent), mutually distinct.
+- Each assumption must be an INDICATIVE statement of fact about the domain as it already
+  is -- NOT a claim that the subgoals will achieve the parent. NEVER write an assumption of
+  the form "X will lead to / ensures / reduces / achieves <the parent goal>": that smuggles
+  the conclusion onto the premise side and is rejected. Do not repeat the parent goal's
+  outcome words in an assumption. Leave "assumptions" empty if you have no genuine domain fact.
