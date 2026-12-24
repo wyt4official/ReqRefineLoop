@@ -1,0 +1,142 @@
+[
+  {
+    "id": "C1",
+    "number": 1,
+    "root_goal": "Book requests shall be satisfied.",
+    "domain_description": "A university library lends books to its members. A book is held as one or more physical copies, and a borrower performs a checkout against a copy rather than against the title. A borrower may hold only a limited number of items at a time and may keep an item only for a limited period. When that period runs out the library sends the borrower a reminder. Members also consult the library for bibliographical information in the subject areas it covers, and what a given member reads is treated as private. Demand for popular titles regularly exceeds the number of copies the library holds.",
+    "source": "Dardenne, van Lamsweerde, Fickas — Goal-directed requirements acquisition (Science of Computer Programming 20, 1993)"
+  },
+  {
+    "id": "C4",
+    "number": 2,
+    "root_goal": "Incidents shall be resolved.",
+    "domain_description": "An emergency medical service answers calls from the public and sends ambulances to incidents. The service works to a national standard under which an ambulance is mobilised within three minutes of the call. Work passes through several parties: a control assistant takes the emergency call, a resource allocator chooses which vehicle to send, a radio operator relays instructions, a station printer and a mobile data terminal carry the assignment to the crew, and an automatic vehicle location system reports where each vehicle is. The location a caller gives may be imprecise or confused, the nearest free vehicle may still be far from the incident, and radio contact is not always available.",
+    "source": "van Lamsweerde, Letier — Handling Obstacles in Goal-Oriented Requirements Engineering (IEEE TSE 26(10), 2000)"
+  },
+  {
+    "id": "C6",
+    "number": 3,
+    "root_goal": "Trains shall remain free of collision.",
+    "domain_description": "An automatic train control system governs the speed and acceleration of trains on a metropolitan rail network. Track is divided into segments, and each segment carries a speed limit set by the physical characteristics of that stretch. A train has a location along the track, a current speed, and a worst-case stopping distance that follows from that speed. Trains run one behind another on the same track, so a train that stops suddenly becomes an obstacle for the train behind it. Command messages carry a train identifier together with a commanded speed and acceleration. Gates and switches on the network can be open or closed and can sit in the wrong position.",
+    "source": "van Lamsweerde — Goal-Oriented Requirements Engineering: A Guided Tour (RE 2001)"
+  },
+  {
+    "id": "C9",
+    "number": 4,
+    "root_goal": "The desired speed of the driver shall be maintained.",
+    "domain_description": "An adaptive cruise control system is fitted to a road vehicle. The driver sets a desired travelling speed, and the system holds the vehicle at that speed while the road ahead is clear. Vehicles travelling ahead of the equipped vehicle are detected by an on-board sensor. When a vehicle ahead is closer than the safety distance for the current speed, the system slows the equipped vehicle; when the road ahead clears again, it accelerates back towards the set speed. Systems of this kind differ in the functionality they offer. The simplest ones only detect vehicles ahead and decelerate or accelerate accordingly, and leave steering to the driver.",
+    "source": "Ulfat-Bunyadi, Gol Mohammadi, Heisel — Supporting the systematic goal refinement in KAOS using the Six-Variable Model (ICSOFT 2018, pp.102-111)"
+  },
+  {
+    "id": "C10",
+    "number": 5,
+    "root_goal": "Access control shall be enforced.",
+    "domain_description": "A health club runs classes for its members and employs staff whom it pays wages. Members hold a membership that admits them to the premises and lets them reserve a place in a class through a voucher scheme; the club also runs a website carrying its class information and a chat facility. Access to the premises is by a card presented to a reader at the door, and the club keeps a record of who is on the premises at any time. Members and staff are admitted under different terms, and a membership may lapse or be restricted. A club manager is responsible for the premises.",
+    "source": "Espada, Goulão, Araújo — A Framework to Evaluate Complexity and Completeness of KAOS Goal Models (CAiSE 2013 / EmpiRE 2011)"
+  },
+  {
+    "id": "C11",
+    "number": 6,
+    "root_goal": "Book orders shall be fulfilled.",
+    "domain_description": "A wholesale book seller takes orders from corporate customers and fills them from its suppliers. A customer may ask for a price before committing, and the seller quotes from prices its suppliers give it. An order is settled by a payment instrument the customer chooses, and both card payments and money orders are in use; card payments carry a risk of fraud that the seller absorbs. Shipping is a state an order passes through, and a courier is chosen per shipment. Trading terms vary by customer: some customers are required to pay before goods leave, and some orders are marked rush and shipped by a faster carrier.",
+    "source": "Liaskos, McIlraith, Sohrabi, Mylopoulos — Integrating Preferences into Goal Models for Requirements Engineering (RE 2010)"
+  },
+  {
+    "id": "C12",
+    "number": 7,
+    "root_goal": "Clothes shall be washed.",
+    "domain_description": "A laundry system controls a set of washing machines on behalf of a household. A machine occupies one of four states: free, selected, ready and wash-completed. Each machine carries a drum, a powder compartment and a program slot, and a program is identified by a name and a declared duration. A sensor on the machine reads green while operation stays within that declared behaviour. The household's electricity is metered in units and capped at a fixed maximum. Laundry accumulates between washes and the outstanding amount is counted. Which machine handles which load is decided by the system rather than by the household.",
+    "source": "Baresi, Pasquale, Spoletini — Fuzzy Goals for Requirements-Driven Adaptation (RE 2010)"
+  },
+  {
+    "id": "C13",
+    "number": 8,
+    "root_goal": "Users shall be protected.",
+    "domain_description": "The regional government of Trentino, Italy, supplies a public transport service to the citizens of the region. The service is planned and funded by the government and operated by drivers it employs. Its vehicles run on public roads shared with private traffic, and its passengers travel within and between the towns of a mountainous region. Because the service is publicly funded, the cost it carries per passenger is tracked alongside the service it delivers. The government reviews the service as part of a regional citizen-mobility programme run with an industrial research partner.",
+    "source": "Sebastiani, Giorgini, Mylopoulos — Simple and minimum-cost satisfiability for goal models (CAiSE 2004)"
+  },
+  {
+    "id": "C15",
+    "number": 9,
+    "root_goal": "User safety shall be maintained.",
+    "domain_description": "An exoskeleton is a wearable robotic device attached to the limbs of its user. Devices of this kind are built for rehabilitation, for functional assistance, and for improving the quality of life of people with reduced mobility. Each joint of the device is attached to a corresponding human joint, and the device moves together with the wearer, so it must reproduce human movement to a functional level. A human joint tolerates only a limited torque and a limited range of motion, and both limits differ from person to person. Unlike most engineering products, exoskeletons have no commonly established design procedure, and a device is expected to be robust, comfortable and economical as well as functional.",
+    "source": "Souza, Sanfilippo, Silva, Forner Cordero — Modular Exoskeleton Design: Requirement Engineering with KAOS (2016)"
+  },
+  {
+    "id": "C17",
+    "number": 10,
+    "root_goal": "For every encoded request for a ride, the passenger shall arrive at their destination.",
+    "domain_description": "A carpooling service acts as a marketplace in which drivers offer empty seats in their cars and travellers take them under agreed conditions. A driver about to make a journey is matched in real time with travellers searching for a ride along a common route. Drivers are assumed to carry a GPS navigation device and a touch-screen phone, so their position and intended route are available to the service while they drive. The usefulness of the service depends critically on the size of the marketplace, so the service must remain attractive to drivers and must not overconstrain them. A ride is agreed between one driver and one or more passengers before the journey begins.",
+    "source": "Cailliau, van Lamsweerde — Assessing requirements-related risks through probabilistic goals and obstacles (Requirements Eng. J., 2013)"
+  },
+  {
+    "id": "C18",
+    "number": 11,
+    "root_goal": "Fraud shall be detected and resolved.",
+    "domain_description": "An intelligent enterprise framework is used by banks and other financial institutions to monitor financial transactions. Transaction records are collected from the institution's operational systems and stored, together with the detection rules the institution maintains. Two kinds of checking run against them: batches accumulated during the day are checked overnight, and individual transactions are also checked as they arrive. Transaction volumes are high, and a single institution may run the framework across many sites in different countries. The output is worked on by two groups of staff: fraud investigators, who look into suspicious cases, and collectors, who act on the ones that turn out to be genuine. Each group can handle only a fixed number of cases per day.",
+    "source": "Duboc, Letier, Rosenblum — Systematic Elaboration of Scalability Requirements through Goal-Obstacle Analysis (IEEE TSE 39(1):119-140, 2013)"
+  },
+  {
+    "id": "C19",
+    "number": 12,
+    "root_goal": "Faults shall be detected.",
+    "domain_description": "A power plant is watched by a monitoring system built from two components. A PRECON component reads the plant's sensors; an ALARM component drives the plant's alarms; information passes from the first to the second. Sensor readings are held in a database that plant operators consult. Faults arise at identifiable locations in the plant. A fault carries a status that changes over its lifetime, and so does an alarm. Sensors themselves can fail, and readings taken from different sensors can disagree. The link between the two components is shared with other traffic, so transmission is neither instantaneous nor guaranteed.",
+    "source": "Jani, Vanderveken, Perry — Deriving Architecture Specifications from KAOS Specifications: A Research Case Study (EWSA 2005)"
+  },
+  {
+    "id": "C20",
+    "number": 13,
+    "root_goal": "Cycab transportation requests shall be satisfied.",
+    "domain_description": "A Cycab is a small self-service electric vehicle with fully automated driving capability, controlled by embedded software. Vehicles of this kind operate in restricted-access zones such as historic city centres, airports, railway stations and university campuses, where private cars are limited or excluded. A user requests transport within such a zone and is carried to a destination inside it. The vehicles are an experimental platform: prototypes are built in small numbers, are tested frequently, and their features change between versions, so the set of options a given deployment offers is not fixed. Deployments differ, for instance, in how a vehicle is called and in how it establishes its own position.",
+    "source": "Semmak, Gnaho, Brunet, Laleau — How to Adapt the KAOS Method to the Requirements Engineering of Cycab Vehicle (2009)"
+  },
+  {
+    "id": "S2",
+    "number": 14,
+    "root_goal": "Tactical unmanned aerial vehicles shall be commanded and controlled from a single system.",
+    "domain_description": "A ground control system serves the military services as one point of command, control, data receipt, data processing, data export and dissemination for tactical unmanned aerial vehicles. It consists of the software, the software-related hardware and the ground support hardware needed to control those vehicles, and it connects to specifically identified command, control, communications, computers and intelligence systems. Five discrete levels of interaction are distinguished: receipt and transmission of secondary imagery or data; direct receipt of imagery or data; control of the vehicle's payload as well as direct receipt; control of the vehicle other than launch and recovery; and full control from takeoff to landing. The system is scalable to the deployment the user requires.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '1999 - tcs'"
+  },
+  {
+    "id": "S3",
+    "number": 15,
+    "root_goal": "A graphical interface to the program transformation system shall be provided to its users.",
+    "domain_description": "A transformation system applies a sequence of transformations to a target program by following the instructions of a transformation language program, which consists of sequences of transformation instructions together with constructs controlling how those transformations are applied. The target is written in an abstract language and the output in a more concrete one; because the transformations preserve the semantics of the target, the output program is assured to be correct. Programs are held as syntax derivation trees. A tree is searched over tokens rather than characters, so the smallest unit of a search is a token and a search depends on the lexical specification and grammar of that tree's language. The system is publicly available and its graphical interface is delivered with it.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '2001 - hats'"
+  },
+  {
+    "id": "S4",
+    "number": 16,
+    "root_goal": "A user's passwords and account data shall be kept in an encrypted database.",
+    "domain_description": "A password manager holds a database containing the data of one or more users. Each user's data are divided into groups and subgroups, and those groups hold entries carrying usernames, passwords and URLs that can be sent or copied to websites, applications and accounts. Every user has a unique master key, either simple or composite, whose combination opens the database uniquely; if the key is lost the database cannot be recovered. A one-time key can also be created for use in a single transaction, so that it cannot be reused afterwards. The manager runs under WINE and on 32-bit Microsoft Windows releases, and older releases run without feature limits or data loss.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '2008 - keepass'"
+  },
+  {
+    "id": "S6",
+    "number": 17,
+    "root_goal": "Faults in heating and air-conditioning subsystems shall be detected and identified.",
+    "domain_description": "Diagnostics on heating, ventilation and air-conditioning units and subsystems are performed largely by hand. Sensed data such as temperatures and pressures are obtained from data acquisition devices that measure and store them over periods of several days to several weeks; the data are then displayed graphically, and a human expert judges the condition of the unit from those plots. An automated tool is used primarily by building operators and facilities managers, and only secondarily by service technicians, energy service providers and operation supervisors, who differ widely in computer expertise: some require an immediate result, while others review results generated over an arbitrary period. Fixed data such as set points, specifications and configuration are entered by hand and stored for later use.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '2003 - pnnl'"
+  },
+  {
+    "id": "S7",
+    "number": 18,
+    "root_goal": "The contents and value of a store's inventory shall be recorded and maintained.",
+    "domain_description": "A building-materials reuse retailer receives donated items and sells them on. Staff create, maintain and view the contents and value of the inventory, which is held in categories. Items enter the inventory through three donation processes: drop-off, pick-up and deconstruction; each item is traceable from the donation that brought it in through to its sale. Staff hold graded roles. A receiving associate receives donated items at the receiving door; a manager may in addition change item properties; a director may in addition view, create, modify and delete users; an administrator may perform any function. The retailer already runs QuickBooks point-of-sale software and a public website, and both exchange data with the inventory.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '2009 - inventory 2.0'"
+  },
+  {
+    "id": "S10",
+    "number": 19,
+    "root_goal": "Content shall be delivered through cooperating delivery networks.",
+    "domain_description": "Content delivery networks distribute content on behalf of publishers to users spread across the world. A single provider reaches only the regions where it has capacity, so providers cooperate: each remains autonomous and keeps its own infrastructure, while shared facilities let a group of them appear to a publisher as one larger network. Resources contributed to the group are drawn on by whichever participant needs them, which gives each participant more scale and reach than it holds alone. Because the participants are separate businesses, the terms on which resources are shared and accounted for are part of the arrangement rather than a technical detail.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '2008 - peering'"
+  },
+  {
+    "id": "S11",
+    "number": 20,
+    "root_goal": "Software models shall be connected to hardware models of a device under test.",
+    "domain_description": "System-on-chip design teams verify a device under test by running a software model that describes its behaviour against a structural model that describes its implementation. The two models run on different tools, typically a simulator on one side and an emulator on the other, supplied by different vendors. A modelling interface carries messages between them over channels; a channel has a port at each end, and it carries untimed messages whose level of abstraction is not fixed. Channels join software proxy models to message ports on the hardware side rather than joining software models to one another.",
+    "source": "PURE: a Dataset of Public Requirements Documents (Ferrari, Spagnolo & Gnesi, RE'17), Zenodo 10.5281/zenodo.7118517; document '2002 - sce api'"
+  }
+]
