@@ -1,0 +1,10 @@
+Jinja2==3.1.6
+nltk==3.9.2
+torch==2.11.0
+transformers==5.12.1
+accelerate==1.13.0
+huggingface-hub==1.12.1
+sentencepiece==0.2.1
+protobuf==6.33.5
+minicheck @ git+https://github.com/Liyan06/MiniCheck.git@b58b9fa69acbd1015ec970fa65dd752413a053d2
+vllm==0.23.0
